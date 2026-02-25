@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chucks Kitchen</title>
+    <link rel="stylesheet" href="css/payment.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Island+Moments&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="logo">Chuks Kitchen</div>
+
+        <!-- Desktop Nav -->
+        <nav class="main-nav" aria-label="Primary">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="foodlist.html">Explore</a></li>
+            <li><a href="cart.html">My Orders</a></li>
+            <li><a href="#">Account</a></li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Login -->
+        <div class="header-cta">
+          <a class="btn btn-secondary" href="signin.html">Login</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button class="menu-toggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="payment-page">
+      <div class="container">
+        <div class="payment-card">
+          <h1>Payment</h1>
+          <hr />
+
+          <form class="payment-form">
+            <fieldset class="pay-with">
+              <legend>Pay With..</legend>
+              <label
+                ><input type="radio" name="pay" value="card" checked />
+                <span class="active">Card</span></label
+              >
+              <label
+                ><input type="radio" name="pay" value="bank" />
+                <span>Bank</span></label
+              >
+              <label
+                ><input type="radio" name="pay" value="transfer" />
+                <span>Transfer</span></label
+              >
+            </fieldset>
+
+            <label for="cardnumber">Card Number</label>
+            <input
+              id="cardnumber"
+              type="text"
+              placeholder="1234 5678 9101 1121"
+            />
+
+            <div class="row">
+              <div class="col">
+                <label for="exp">Expiration Date</label>
+                <input id="exp" type="text" placeholder="MM/YY" />
+              </div>
+              <div class="col">
+                <label for="cvv">CVV</label>
+                <input id="cvv" type="text" placeholder="123" />
+              </div>
+            </div>
+
+            <label class="checkbox"
+              ><input type="checkbox" /> Save card details</label
+            >
+
+            <button class="btn btn-pay" type="button">Pay N9,900</button>
+
+            <p class="privacy">
+              Your personal data will be used to process your order, support
+              your experience throughout this website, and for other purposes
+              described in our privacy policy.
+            </p>
+          </form>
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col brand">
+          <h3 class="logo">Chuks Kitchen</h3>
+          <p>
+            Bringing the authentic flavors of Nigerian home cooking to your
+            table, with passion and care.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Explore</a></li>
+            <li><a href="#">My Order</a></li>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>+234 801 234 5678</p>
+          <p>hello@chukskitchen.com</p>
+          <p>123 Taste Blvd, Lagos, Nigeria</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2020 Lift Media. All rights reserved.</p>
+      </div>
+      <a href="#" class="scroll-top" aria-label="Scroll to top">
+        <img src="assets/svg/Up arrow.svg" alt="Up arrow" />
+      </a>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

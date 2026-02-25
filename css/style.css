@@ -1,0 +1,477 @@
+/* --- CSS Variables --- */
+:root {
+  --primary-color: #ff7a18; /* Orange */
+  --secondary-color: #1e88e5; /* Blue */
+  --dark-bg: #62422e; /* Dark Brown for Footer (matched to provided swatch) */
+  --text-dark: #1f2937;
+  --text-light: #ffffff;
+  --text-grey: #1f2937;
+  --bg-light-grey: #ffffff;
+  --bg-light-peach: #fff7ed;
+  --border-light: #f3f4f6;
+}
+
+/* --- General Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-light-grey);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* --- Layout --- */
+.split-layout {
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile: single column */
+  height: 100vh;
+}
+
+.image-section .hero-img {
+  width: 100%;
+  height: 300px; /* Fixed height for mobile hero image */
+  object-fit: cover;
+}
+
+.content-section {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Header --- */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10rem;
+}
+
+.logo {
+  font-family: "Island Moments", cursive;
+  font-weight: 400;
+  font-size: 3rem;
+  color: var(--primary-color);
+  /* A more script-like font could be added here if desired */
+}
+
+/* --- Hero Main Content --- */
+.hero-main {
+  max-width: 600px;
+  margin: 0 1rem; /* Center content horizontally */
+  text-align: center;
+  justify-content: left;
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  font-style: bold;
+  line-height: 42px;
+  margin-bottom: 1rem;
+}
+
+.hero-desc {
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-style: medium;
+  line-height: 24px;
+  color: var(--text-grey);
+  margin-bottom: 2.5rem;
+}
+
+/* --- Features --- */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile: single column */
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+  text-align: left;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 0;
+}
+
+.icon-box {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+}
+
+.icon-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.feature-item span {
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-style: medium;
+  line-height: 24px;
+}
+
+/* --- Buttons --- */
+.cta-buttons {
+  display: grid;
+  gap: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 1.3rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background-color: #fff;
+  color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-color);
+  color: #fff;
+}
+
+.btn-signin {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.7rem 3rem;
+  border: 2px solid var(--secondary-color);
+  border-radius: 10px;
+  color: var(--secondary-color);
+  background-color: transparent;
+  width: auto;
+}
+
+.btn-signin:hover {
+  background-color: var(--secondary-color);
+  color: #fff;
+}
+
+/* --- Legal Section (Privacy & Terms) --- */
+
+.legal-links {
+  margin-top: 9rem;
+  text-align: center;
+}
+
+.legal-divider {
+  border: none;
+  border-top: 1px solid var(--border-light);
+  margin-bottom: 1.5rem;
+}
+
+.legal-links p {
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-style: medium;
+  line-height: 24px;
+  color: var(--text-grey);
+}
+
+.legal-links a {
+  color: #64b5f6;
+  margin-left: 1rem;
+  font-weight: 500;
+}
+
+.legal-links a:hover {
+  text-decoration: underline;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: var(--dark-bg);
+  color: #ffffff;
+  padding: 70px 100px 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  font-family: "Jost", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.footer-col {
+  flex: 1;
+}
+
+.footer-col h4 {
+  margin-top: 0.5rem;
+  font-size: 1.55rem;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.footer-col.brand p {
+  font-family: "Jost", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 500;
+  font-style: medium;
+  line-height: 1.6;
+  color: #f5f5f5;
+  width: 65%;
+}
+
+.footer-col p {
+  font-size: 15px;
+  line-height: 2.5;
+  color: #f5f5f5;
+}
+.footer-col li {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #f5f5f5;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  text-decoration: none;
+  color: #f5f5f5;
+  transition: 0.3s ease;
+}
+
+.footer-col a:hover {
+  color: #ffd9b3;
+}
+
+.brand .logo {
+  font-family: "Island Moments", cursive;
+  font-weight: 400;
+  font-size: 2.5rem;
+  color: var(--primary-color); /* orange logo color */
+}
+
+.footer-bottom {
+  margin-top: 60px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+/* Scroll-to-top button (blue circle with up-arrow) */
+.scroll-top {
+  position: absolute;
+  right: 60px;
+  bottom: -31rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.scroll-top img {
+  width: 52px;
+  height: 52px;
+  display: block;
+}
+
+.scroll-top:hover {
+  transform: translateY(-4px);
+  opacity: 0.95;
+}
+
+/* --- Mobile First (Base Styles Already Cover Mobile) --- */
+/* Hero Image on Mobile */
+@media (max-width: 767px) {
+  .split-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .image-section .hero-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    padding: 1rem;
+  }
+
+  .content-section {
+    padding: 1rem;
+    overflow-y: visible;
+  }
+
+  .top-header {
+    margin-bottom: 1rem;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+  }
+
+  .logo {
+    margin-top: 1rem;
+    font-size: 3rem;
+  }
+
+  .btn-signin {
+    margin-bottom: 2rem;
+    margin-left: 14rem;
+    padding: 0.7rem 2rem;
+    font-size: 1rem;
+  }
+
+  .hero-main {
+    max-width: 600px;
+    margin: 0 auto;
+    margin-bottom: 9rem;
+    text-align: left;
+    padding: 0 1rem;
+  }
+
+  .hero-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-desc {
+    font-size: 1.05rem;
+    line-height: 140%;
+    margin-bottom: 1.5rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .feature-item {
+    padding: 0.5rem;
+    gap: 1rem;
+    background-color: var(--border-light);
+    border-radius: 8px;
+  }
+
+  .icon-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .feature-item span {
+    font-size: 1.1rem;
+  }
+
+  .cta-buttons {
+    gap: 1rem;
+  }
+
+  .btn {
+    padding: 1rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .legal-links {
+    margin-top: 3rem;
+  }
+
+  .footer {
+    display: none;
+  }
+}
+/* --- Tablet Layout (768px and up) --- */
+@media (min-width: 768px) {
+  .split-layout {
+    grid-template-columns: 1fr 1fr; /* 50/50 split */
+    height: 100vh;
+  }
+
+  .image-section .hero-img {
+    height: 100%; /* Full height image */
+  }
+
+  .content-section {
+    overflow-y: auto; /* Allow content on the right to scroll */
+    padding: 2rem 4rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns for features */
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(4, 1fr); /* 4 columns for footer */
+  }
+}
+
+/* --- Desktop Layout (1024px and up) --- */
+@media (min-width: 1024px) {
+  .hero-main {
+    text-align: left;
+  }
+
+  .content-section {
+    padding: 3rem 6rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .scroll-top {
+    right: 20px;
+    bottom: 20px;
+  }
+}
