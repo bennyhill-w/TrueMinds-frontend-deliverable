@@ -1,5 +1,7 @@
 # Chuks Kitchen — Frontend Deliverable
 
+LIVE-DEMO: https://bennyhill-w.github.io/TrueMinds-frontend-deliverable/
+
 **Project Overview**
 
 This repository contains a responsive frontend implementation of the Figma food-ordering UI provided for the TrueMinds deliverable. It includes a single-page hero (`index.html`) and multiple supporting screens that replicate the Figma screens (home, food list, details, cart, payment, order-completion, signin, signup, summary, loading).
